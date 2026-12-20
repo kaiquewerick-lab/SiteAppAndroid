@@ -89,3 +89,5 @@ shutil.rmtree(SITE/"src/app/api",ignore_errors=True)
 shutil.rmtree(SITE/"src/db",ignore_errors=True)
 (SITE/"drizzle.config.json").unlink(missing_ok=True)
 print("Static source prepared.")
+
+# Trigger a fresh GitHub Pages build with automatic enablement.
